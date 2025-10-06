@@ -161,26 +161,6 @@ main (production) ←── release/v1.x.x ←── develop ←── feature/n
 - **Staging**: `main` branch → Manual approval
 - **Production**: `main` branch → Change window + approval
 
-## 📈 Roadmap
-
-### Q4 2025
-
-- [ ] Launch MVP com funcionalidades principais
-- [ ] Integração completa com sistema corporativo
-- [ ] Dashboard básico de métricas
-
-### Q1 2026
-
-- [ ] Relatórios avançados e BI
-- [ ] Notificações push e configuráveis
-- [ ] API pública para integrações
-
-### Q2 2026
-
-- [ ] Mobile app companion
-- [ ] Analytics avançados
-- [ ] Automações baseadas em regras
-
 ## 🤝 Contribuindo
 
 ### Como Contribuir
@@ -198,26 +178,6 @@ main (production) ←── release/v1.x.x ←── develop ←── feature/n
 - **Manual**: 2 aprovações (1 senior + 1 tech lead)
 - **Security**: Review obrigatório para mudanças de auth/authorization
 
-## 📞 Suporte e Contatos
-
-### Equipe de Desenvolvimento
-
-- **Tech Lead**: tech-lead@company.com
-- **Senior Engineers**: dev-team@company.com
-- **DevOps**: devops@company.com
-
-### Canais de Comunicação
-
-- **Slack**: `#bits-admin-dev` (desenvolvimento)
-- **Slack**: `#bits-admin-alerts` (alertas e incidentes)
-- **Email**: bits-admin-team@company.com
-
-### Reportar Issues
-
-- **Bugs**: GitHub Issues com template
-- **Features**: GitHub Discussions
-- **Segurança**: security@company.com (privado)
-
 ## 🏷️ Versionamento
 
 Este projeto segue [Semantic Versioning](https://semver.org/):
@@ -227,10 +187,6 @@ Este projeto segue [Semantic Versioning](https://semver.org/):
 - **PATCH**: Bug fixes
 
 **Versão Atual**: v1.0.0
-
-## 📄 Licença
-
-Proprietary - © 2025 Company Name. Todos os direitos reservados.
 
 ---
 
